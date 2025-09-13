@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="Style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+      <h1 style="color: red;">
+        <center>CRUD Operation in Frontend</center>
+    </h1>
+    <hr>
+    <div class="employee-form">
+        <form onsubmit="event.preventDefault();onFormSubmit();">
+            <div>
+                <label>Full Name*</label>
+                <input type="text" id="fullname">
+            </div>
+            <div>
+                <label>Email id*</label>
+                <input type="text" id="email">
+            </div>
+            <div>
+                <label>salary*</label>
+                <input type="number" id="salary">
+            </div>
+            <div>
+                <label>City*</label>
+                <input type="text" id="city">
+            </div>
+            <div class="form-action-buttons">
+                <input type="submit" value="submit">
+            </div>
+        </form>
+    </div>
+
+
+    <br>
+    <div class="employee-table">
+        <table class="list" id="employeelist">
+            <thead>
+                <tr>
+                    <th>Fullname</th>
+                    <th>Email</th>
+                    <th>salary</th>
+                    <th>City</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+
+            </tbody>
+
+        </table>
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+
+</html>
